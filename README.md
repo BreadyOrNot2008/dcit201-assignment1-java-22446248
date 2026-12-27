@@ -66,10 +66,10 @@ Class hierarchy:
 
 ```
 Vehicle
-|-- Trotro
-|-- Taxi
-`-- IntercityBus
-    `-- VipBus
+    Trotro
+    Taxi
+    IntercityBus
+        VipBus
 ```
 
 Compiler error after trying to override `getRegistrationNumber()` in `Taxi`:
