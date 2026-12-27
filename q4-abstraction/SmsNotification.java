@@ -1,4 +1,4 @@
-// Name: <Your Name> | Student ID: <Student ID> | Question: Q4
+// Name: Brendan Agyeman Dapaah | Student ID: 22446248 | Question: 4
 public class SmsNotification extends Notification implements Schedulable {
     public SmsNotification(String recipient, String message) {
         super(recipient, message);

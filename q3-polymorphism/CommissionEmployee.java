@@ -1,4 +1,4 @@
-// Name: Brendan Agyeman Dapaah | Student ID: 22446248 | Question: Q3
+// Name: Brendan Agyeman Dapaah | Student ID: 22446248 | Question: 3
 public class CommissionEmployee extends Employee {
     private final double salesTotal;
     private final double commissionRate;

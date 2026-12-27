@@ -1,4 +1,4 @@
-// Name: Brendan Agyeman Dapaah | Student ID: 22446248 | Question: Q2
+// Name: Brendan Agyeman Dapaah | Student ID: 22446248 | Question: 2
 import java.util.Locale;
 
 public class VehicleTest {

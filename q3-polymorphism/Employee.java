@@ -1,4 +1,4 @@
-// Name: Brendan Agyeman Dapaah | Student ID: 22446248 | Question: Q3
+// Name: Brendan Agyeman Dapaah | Student ID: 22446248 | Question: 3
 import java.util.Locale;
 
 public class Employee {
